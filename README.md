@@ -15,9 +15,9 @@ This is my personal portfolio website built using **HTML & CSS** to showcase my 
 - HTML5
 - CSS3
 
-##  Live Preview
+##  Local Preview
 
- https://aymanbouanouj.github.io/portfolio-ayman/
+Download or clone this repository, then open `index.html` in a web browser. [View the HTML source](index.html).
 
 ##  About Me
 
